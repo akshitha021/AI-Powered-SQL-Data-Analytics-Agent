@@ -1,0 +1,229 @@
+id,ts,session_id,question,route,generated_sql,answer,status,latency_ms,error
+1,2026-10-16 08:55:50,eeb26a68,What is the average order value for each region?,text_to_sql,"SELECT region, ROUND(avg_order_value, 2) AS avg_order_value FROM vw_region_performance ORDER BY avg_order_value DESC","The South region has the highest average order value at 513,205.5, followed closely by the North region at 510,811.79 and the West region at 498,894.9. The East region has an average order value of 474,547.61, while the Unknown region recorded the lowest average order value at 276,457.03.",resolved,32342,
+2,2026-09-27 12:22:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,848,
+3,2026-10-15 20:41:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,failed,2379,
+4,2026-10-15 05:48:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,885,
+5,2026-09-29 09:47:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,1157,
+6,2026-10-15 18:19:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1899,
+7,2026-09-30 09:28:36,demo-seed,Show monthly revenue growth,text_to_sql,,passed to a human analyst,escalated,2686,
+8,2026-09-29 03:29:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1847,
+9,2026-09-28 16:12:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,failed,2269,
+10,2026-10-14 18:45:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,822,
+11,2026-09-29 23:25:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,2291,
+12,2026-10-03 01:40:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,1313,
+13,2026-09-23 05:41:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,867,
+14,2026-09-19 02:17:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2193,
+15,2026-10-15 09:59:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1748,
+16,2026-10-12 21:19:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1563,
+17,2026-09-22 18:58:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1873,
+18,2026-09-25 02:03:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,3934,
+19,2026-10-15 10:49:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1252,
+20,2026-10-15 14:04:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1334,
+21,2026-10-08 00:50:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,2921,
+22,2026-10-11 17:09:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,939,
+23,2026-10-08 09:36:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,2212,
+24,2026-09-19 21:04:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,865,
+25,2026-10-09 09:20:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,2377,
+26,2026-09-24 23:50:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1434,
+27,2026-10-13 11:11:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,2221,
+28,2026-10-16 21:27:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2402,
+29,2026-10-17 09:02:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1558,
+30,2026-10-07 09:43:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2114,
+31,2026-09-26 12:10:36,demo-seed,Which quarter had the best sales?,text_to_sql,,passed to a human analyst,failed,3370,
+32,2026-09-19 14:47:36,demo-seed,Which quarter had the best sales?,text_to_sql,SELECT ...,demo answer,resolved,2334,
+33,2026-10-05 10:28:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,1686,
+34,2026-10-15 06:53:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1602,
+35,2026-10-16 10:31:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,700,
+36,2026-10-05 17:04:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,752,
+37,2026-10-05 08:56:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1999,
+38,2026-10-05 21:49:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,951,
+39,2026-10-02 21:37:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1690,
+40,2026-09-24 02:19:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2216,
+41,2026-10-11 20:23:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,747,
+42,2026-10-06 09:00:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,2113,
+43,2026-10-01 03:50:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2016,
+44,2026-10-08 20:19:36,demo-seed,Which quarter had the best sales?,text_to_sql,SELECT ...,demo answer,resolved,1451,
+45,2026-10-09 19:50:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,1809,
+46,2026-09-28 07:21:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,2480,
+47,2026-10-10 20:20:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,3518,
+48,2026-10-17 04:28:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,1667,
+49,2026-10-05 22:45:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,2355,
+50,2026-10-15 06:29:36,demo-seed,Units sold per product,text_to_sql,,passed to a human analyst,escalated,1918,
+51,2026-10-10 21:32:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1978,
+52,2026-10-16 21:39:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,2562,
+53,2026-09-20 15:28:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,1991,
+54,2026-09-23 07:12:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,1679,
+55,2026-09-27 02:40:36,demo-seed,Which quarter had the best sales?,text_to_sql,SELECT ...,demo answer,resolved,877,
+56,2026-10-03 00:18:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,1847,
+57,2026-10-17 08:51:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,3919,
+58,2026-10-12 17:08:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,2392,
+59,2026-09-18 02:03:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1019,
+60,2026-10-16 15:50:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,910,
+61,2026-09-20 07:22:36,demo-seed,Average order value per region,text_to_sql,,passed to a human analyst,escalated,2364,
+62,2026-10-01 05:48:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2264,
+63,2026-10-04 09:32:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,824,
+64,2026-10-02 15:24:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,1894,
+65,2026-10-12 19:51:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,failed,2121,
+66,2026-10-03 07:45:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,1946,
+67,2026-10-12 09:11:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1669,
+68,2026-10-16 02:53:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,2097,
+69,2026-09-22 10:23:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2508,
+70,2026-10-09 12:34:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2281,
+71,2026-10-17 11:51:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1607,
+72,2026-10-01 07:12:36,demo-seed,Show monthly revenue growth,text_to_sql,,passed to a human analyst,failed,2635,
+73,2026-10-01 20:41:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1207,
+74,2026-09-17 18:55:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,2329,
+75,2026-10-14 00:37:36,demo-seed,Which quarter had the best sales?,text_to_sql,SELECT ...,demo answer,resolved,1605,
+76,2026-10-04 11:31:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,1135,
+77,2026-09-24 16:03:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,2999,
+78,2026-10-03 06:31:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2229,
+79,2026-10-02 08:27:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,2067,
+80,2026-10-03 20:25:36,demo-seed,Which quarter had the best sales?,text_to_sql,SELECT ...,demo answer,resolved,1527,
+81,2026-10-07 10:52:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2178,
+82,2026-10-02 22:58:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2140,
+83,2026-09-28 03:55:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1749,
+84,2026-09-18 06:12:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,2494,
+85,2026-10-16 07:49:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1253,
+86,2026-09-21 05:11:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,failed,3162,
+87,2026-09-28 21:08:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2134,
+88,2026-09-21 14:31:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,1075,
+89,2026-10-16 16:21:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,881,
+90,2026-10-15 04:59:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,1998,
+91,2026-09-29 23:45:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,2597,
+92,2026-10-15 20:01:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,2153,
+93,2026-10-12 05:04:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,803,
+94,2026-09-27 03:36:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1787,
+95,2026-09-26 07:56:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,failed,2608,
+96,2026-10-09 12:45:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,731,
+97,2026-10-10 20:27:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1672,
+98,2026-09-25 15:49:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1585,
+99,2026-10-01 03:30:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,2381,
+100,2026-09-20 16:18:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,986,
+101,2026-10-16 09:35:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,729,
+102,2026-10-08 23:18:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1034,
+103,2026-10-04 20:44:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2073,
+104,2026-09-25 04:00:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,792,
+105,2026-10-03 13:53:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1239,
+106,2026-09-30 02:58:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,1200,
+107,2026-10-11 01:50:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1074,
+108,2026-10-02 04:29:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1729,
+109,2026-10-15 04:59:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,1867,
+110,2026-10-05 13:14:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1313,
+111,2026-09-28 19:57:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2447,
+112,2026-09-21 17:39:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,failed,3095,
+113,2026-10-13 04:19:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,4034,
+114,2026-09-20 20:30:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1984,
+115,2026-10-01 09:15:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,2563,
+116,2026-09-21 13:28:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2392,
+117,2026-09-25 14:21:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,failed,4133,
+118,2026-10-12 16:16:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1438,
+119,2026-10-02 18:57:36,demo-seed,Units sold per product,text_to_sql,SELECT ...,demo answer,resolved,803,
+120,2026-09-26 05:40:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1702,
+121,2026-10-14 20:50:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,2538,
+122,2026-10-14 21:50:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,1216,
+123,2026-09-24 07:00:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,2445,
+124,2026-09-20 00:57:36,demo-seed,What is the profit margin per product?,text_to_sql,,passed to a human analyst,escalated,1814,
+125,2026-09-23 12:25:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1963,
+126,2026-09-28 08:59:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1379,
+127,2026-10-07 16:48:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1862,
+128,2026-10-02 04:50:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2076,
+129,2026-10-02 04:05:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2151,
+130,2026-10-03 09:58:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,2530,
+131,2026-10-14 21:52:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,735,
+132,2026-09-30 22:40:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1250,
+133,2026-09-18 06:49:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,852,
+134,2026-10-01 05:04:36,demo-seed,Average order value per region,text_to_sql,SELECT ...,demo answer,resolved,1436,
+135,2026-10-01 04:28:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,2516,
+136,2026-10-01 21:25:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1507,
+137,2026-10-01 14:45:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1623,
+138,2026-10-04 02:16:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,1470,
+139,2026-10-17 02:56:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2237,
+140,2026-09-18 07:20:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2160,
+141,2026-10-09 01:18:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,833,
+142,2026-10-15 01:42:36,demo-seed,Show monthly revenue growth,text_to_sql,,passed to a human analyst,failed,3253,
+143,2026-10-14 12:15:36,demo-seed,How many customers do we have?,text_to_sql,,passed to a human analyst,escalated,2669,
+144,2026-10-08 23:07:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1746,
+145,2026-09-21 23:24:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2510,
+146,2026-10-04 19:06:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1824,
+147,2026-09-17 23:59:36,demo-seed,Total revenue by region,text_to_sql,SELECT ...,demo answer,resolved,1623,
+148,2026-09-20 04:14:36,demo-seed,Revenue on weekends vs weekdays,text_to_sql,SELECT ...,demo answer,resolved,1694,
+149,2026-10-13 08:11:36,demo-seed,Which product has the highest revenue?,text_to_sql,SELECT ...,demo answer,resolved,1667,
+150,2026-10-08 15:44:36,demo-seed,Top 3 products in the North region,text_to_sql,SELECT ...,demo answer,resolved,1232,
+151,2026-10-01 18:59:36,demo-seed,Show monthly revenue growth,text_to_sql,SELECT ...,demo answer,resolved,2069,
+152,2026-10-17 09:12:46,c2d2c9a2,"In each region which product earns the most revnue, and what percentage of that regions, revenue does it represent ?",text_to_sql,"WITH ranked_products AS (
+    SELECT 
+        region,
+        product,
+        SUM(revenue) AS revenue,
+        SUM(SUM(revenue)) OVER (PARTITION BY region) AS region_revenue,
+        ROW_NUMBER() OVER (PARTITION BY region ORDER BY SUM(revenue) DESC) AS rn
+    FROM vw_sales_flat
+    GROUP BY region, product
+)
+SELECT 
+    region,
+    product,
+    ROUND(revenue, 2) AS revenue,
+    ROUND(100.0 * revenue / region_revenue, 2) AS revenue_share_pct
+FROM ranked_products
+WHERE rn = 1
+ORDER BY region","In the East and North regions, Headphones generate the most revenue, accounting for 22.34% ($13,885,045.23) and 23.52% ($15,017,578.57) of their respective regional totals. Keyboards earn the highest share in the South region at 22.52% ($14,213,799.74) and in the Unknown region at 74.94% ($1,243,006.50). In the West region, Monitors lead with the highest revenue, representing 19.72% ($11,311,874.40) of the region's revenue.",resolved,42647,
+153,2026-10-17 09:14:39,c2d2c9a2,"In each region which product earns the most revenue, and what percentage of that regions revenue does it represent ?",text_to_sql,"WITH product_region_sales AS (
+    SELECT
+        region,
+        product,
+        SUM(revenue) AS product_revenue,
+        SUM(SUM(revenue)) OVER (PARTITION BY region) AS region_revenue,
+        ROW_NUMBER() OVER (PARTITION BY region ORDER BY SUM(revenue) DESC) AS rank
+    FROM vw_sales_flat
+    GROUP BY region, product
+)
+SELECT
+    region,
+    product,
+    ROUND(product_revenue, 2) AS product_revenue,
+    ROUND(100.0 * product_revenue / region_revenue, 2) AS percentage_of_region_revenue
+FROM product_region_sales
+WHERE rank = 1
+ORDER BY region","In the East and North regions, Headphones earn the highest revenue, accounting for 22.34% and 23.52% of their total regional revenue, respectively. Keyboards generate the most revenue in the South region at 22.52% and the Unknown region at 74.94%. In the West region, Monitors lead sales, representing 19.72% of the region's revenue.",resolved,29612,
+154,2026-10-17 09:16:16,c2d2c9a2,which region should management focus on to increase revenue next quater and what risks do you see in our product mix?,business_analysis,,"### 1. Key Finding
+
+* **Regional Target:** Management should prioritize **turnaround focus on the East region** and **preservation focus on the North region**. 
+  * In December 2025, the **East region experienced a sharp drop of -88.9%** (falling from $4,949,423.95 to $551,612.83).
+  * The **North region fell -31.7%** in December 2025 (dropping from $6,421,911.80 to $4,387,718.52), despite being the highest cumulative revenue generator ($63,851,474.14).
+  * The **West region** represents the lowest-performing active sales region overall at $57,372,913.06, lagging North ($63.85M), South ($63.12M), and East ($62.17M).
+* **Product Mix Risks:**
+  * **Data Quality & Unallocated Revenue Risk:** $3,091,823.05 (1.25%) of total revenue is tied to an ""Unknown"" product category (and $1,658,742.16 to an ""Unknown"" region), creating governance and reporting risks.
+  * **Long-Tail Lag (Webcams):** Webcams are relegated to the ""long tail"" segment (11.99% revenue share / $29,753,931.48), performing well below the top core products (Headphones at 18.73% / $46.49M and Keyboards at 18.53% / $45.98M).
+  * **Slowing Overall Momentum:** Total monthly revenue has contracted for two consecutive months (-3.98% in Nov 2025, -6.46% in Dec 2025), dropping overall revenue to $18,394,319.19 in Dec 2025—well below the 3-month moving average peak of $23,349,063.89 seen in July 2025.
+
+---
+
+### 2. Why It Matters
+
+* **Revenue Contagion:** The near-total collapse of December sales in the East region (-88.9%) directly eroded Q4 performance and explains much of the month-over-month decline in company-wide revenue.
+* **Capital Disconnection:** Webcams ($29.75M) and unclassified product entries ($3.09M) represent $32.85M in revenue that is underperforming or untracked, limiting accurate demand planning and cross-selling capabilities.
+* **Regional Disparities:** While North and East rely heavily on Headphones (generating $15,017,578.57 and $13,885,045.23 respectively), West relies on Monitors ($11,311,874.40) and South on Keyboards ($14,213,799.74). Broad top-line drops indicate operational or fulfillment disruptions rather than product-level weakness alone.
+
+---
+
+### 3. Recommended Strategy
+
+1. **Immediate East Region Audit & Stabilization:**
+   * Investigate operational breakdowns, inventory shortages, or lost major customer accounts in the **East region** that caused the fall from $4.95M to $551.6K in December.
+   * Re-establish baseline distribution for East's top seller (**Headphones**).
+2. **Product Taxonomy Cleanup:**
+   * Enforce data entry controls to reclassify the **$3,091,823.05 in Unknown products** and **$1,658,742.16 in Unknown regions** back into accountable business units.
+3. **Webcam Strategy Overhaul:**
+   * Lift Webcams out of the long-tail segment by bundling them with core products like Laptops ($43.89M core revenue) or Monitors in the West region.
+4. **Targeted Regional Playbooks:**
+   * **North & East:** Focus marketing and inventory allocation on Headphones ($15.02M and $13.89M top sellers).
+   * **West:** Scale total market share by expanding Monitor inventory ($11.31M top seller).
+
+---
+
+### 4. Expected Impact
+
+* **Revenue Recovery:** Restoring the East region to its November baseline ($4.95M/month) would immediately add ~$4.4M in monthly top-line revenue next quarter.
+* **100% Data Auditability:** Eliminating ""Unknown"" product/region tags brings full transparency to $4.75M in combined untracked revenue.
+* **Portfolio Diversification:** Cross-selling long-tail Webcams ($29.75M) with core hardware (Laptops/Monitors) helps reverse the recent company-wide downward monthly growth trend (-6.46% in Dec 2025).",resolved,25997,
