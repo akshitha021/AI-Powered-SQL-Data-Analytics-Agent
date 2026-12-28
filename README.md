@@ -1,6 +1,5 @@
 # AI-Powered-SQL-Data-Analytics-Agent
 Built an AI-powered SQL analytics agent using Python, SQL, LangChain and LLM APIs to convert natural-language business questions into SQL queries, retrieve database insights, and generate actionable analytical responses through an interactive interface.
-e534c2109eecb8b173fccffde3ed009b206366c4
 
 # SQL Data Warehouse + Text-to-SQL layer (add-on for Data Analyst AI Agent)
 
